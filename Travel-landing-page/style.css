@@ -1,0 +1,1280 @@
+/* <------------------------------ Common styling starts ------------------------------> */
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  justify-self: center;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+/* <------------------------------ Common styling completed ------------------------------> */
+
+/* <------------------------------ Header section starts ------------------------------> */
+
+header {
+  justify-self: center;
+  width: 1920px;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  justify-self: center;
+  margin-top: 30px;
+  width: 1170px;
+}
+
+header nav .Logo {
+  display: flex;
+  gap: 8px;
+  font-family: "volkhov", sans-serif;
+  font-size: 24px;
+  margin-left: 10px;
+}
+
+header nav .logo-image {
+  height: 19px;
+  width: 19px;
+  margin-top: 10px;
+  color: #666666;
+}
+
+header nav ul {
+  display: flex;
+  list-style-type: none;
+  gap: 25px;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  margin-left: 70px;
+}
+
+header nav .log-sign {
+  margin-right: 10px;
+}
+
+header nav .login {
+  color: #fd8d3a;
+  font-family: "poppins", sans-serif;
+  margin-right: 30px;
+}
+
+header nav .signup {
+  font-family: "poppins", sans-serif;
+  margin-left: 50px;
+  background-color: #fa7436;
+  padding-inline: 25px;
+  padding-block: 9px;
+  color: white;
+  border-radius: 5px;
+}
+
+header .container {
+  display: flex;
+  margin-top: 25px;
+  position: relative;
+}
+
+header .container .left {
+  margin-top: 90px;
+  position: absolute;
+  left: 382px;
+}
+
+header .container .left .start {
+  font-size: 64px;
+  font-family: "volkhov", sans-serif;
+}
+
+header .container .left .start .journey {
+  color: #fa7436;
+}
+
+header .container .left .team {
+  font-family: "poppins", sans-serif;
+  font-size: 20px;
+  color: #666666;
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+header .container .left .discover {
+  padding-inline: 15px;
+  padding-block: 10px;
+  color: #fa7436;
+  background-color: white;
+  font-size: 18px;
+  font-family: "poppins", sans-serif;
+  border: 1px solid #fa7436;
+  border-radius: 5px;
+}
+
+header .container .right {
+  display: flex;
+  position: absolute;
+  right: 220px;
+}
+
+header .info {
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+  margin-top: 650px;
+  padding-block: 20px;
+  padding-inline: 20px;
+  box-shadow: 0px 2px 9px 2px rgba(0, 0, 0, 0.1);
+}
+
+header .info .details {
+  display: flex;
+  gap: 120px;
+}
+
+header .info .details .location {
+  display: flex;
+  gap: 2px;
+}
+
+header .info .details .location .bold {
+  font-family: "poppins", sans-serif;
+  font-size: 16px;
+}
+
+header .info .details .question {
+  font-family: "poppins", sans-serif;
+  font-size: 12px;
+  color: #666666;
+  margin-top: 2px;
+}
+
+header .info .explore-btn {
+  margin-top: 9px;
+}
+
+header .info .explore-btn .explore {
+  margin-left: 70px;
+  background-color: #fa7436;
+  padding-inline: 25px;
+  padding-block: 9px;
+  color: white;
+  font-size: 18px;
+  font-family: "poppins", sans-serif;
+  border-radius: 5px;
+}
+
+/* <------------------------------ header section completed ------------------------------> */
+
+/* <------------------------------ Things section starts ------------------------------> */
+
+.things-section {
+  margin-top: 70px;
+  padding-block: 80px;
+  justify-self: center;
+  width: 100%;
+  background-color: #f7f8fc;
+}
+
+.things-section .things {
+  display: flex;
+  justify-self: center;
+  margin-left: 250px;
+}
+
+.things-section .things .todo-heading {
+  text-align: center;
+  font-size: 48px;
+  font-family: "volkhov", sans-serif;
+}
+
+.things-section .things .todo-heading .todo {
+  color: #fa7436;
+}
+
+.things-section .things .todo-content {
+  color: #666666;
+  line-height: 32px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-family: "poppins", sans-serif;
+  text-align: center;
+}
+
+.things-section .things .flight-image {
+  margin-top: 5px;
+  margin-left: 40px;
+}
+
+.things-section .todo-cards {
+  display: flex;
+  justify-self: center;
+  gap: 70px;
+  margin-top: 50px;
+}
+
+.things-section .todo-cards .todo-card1 {
+  padding: 35px;
+  box-shadow: 0px 3px 9px 3px rgba(0, 0, 0, 0.1);
+}
+
+.things-section .todo-cards .todo-card2 {
+  padding: 35px;
+  box-shadow: 0px 3px 9px 3px rgba(0, 0, 0, 0.1);
+}
+
+.things-section .todo-cards .todo-card3 {
+  padding: 35px;
+  box-shadow: 0px 3px 9px 3px rgba(0, 0, 0, 0.1);
+}
+
+.things-section .todo-cards .card-heading {
+  font-size: 24px;
+  font-family: "poppins", sans-serif;
+  font-weight: 600;
+  margin-top: 50px;
+}
+
+.things-section .todo-cards .card-content {
+  color: #666666;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  margin-block: 20px;
+}
+
+/* <------------------------------ Things section completed ------------------------------> */
+
+/* <------------------------------ Discount section starts ------------------------------> */
+
+.discount-section {
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+.discount-section .exclusive {
+  text-align: center;
+  font-size: 48px;
+  font-family: "volkhov", sans-serif;
+}
+
+.discount-section .exclusive .deals {
+  color: #fa7436;
+}
+
+.discount-section .booking {
+  text-align: center;
+  color: #666666;
+  line-height: 32px;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 18px;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+}
+
+.discount-section .countries {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.discount-section .countries .cities {
+  box-shadow: 0px 3px 9px 3px rgba(0, 0, 0, 0.1);
+}
+
+.discount-section .countries .cities .madrid {
+  display: flex;
+  justify-content: space-around;
+  gap: 80px;
+  margin-block: 25px;
+}
+
+.discount-section .countries .cities .madrid .mad {
+  line-height: 26px;
+  font-size: 24px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+}
+
+.discount-section .countries .cities .madrid .star {
+  display: flex;
+  gap: 6px;
+  margin-right: 5px;
+}
+
+.discount-section .countries .cities .madrid .star .star1 {
+  height: 15px;
+  margin-top: 3px;
+}
+
+.discount-section .countries .cities .madrid .star .rating {
+  line-height: 24px;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  color: #666666;
+}
+
+.discount-section .countries .cities .country {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+  margin-block: 25px;
+}
+
+.discount-section .countries .cities .country .spain {
+  display: flex;
+  justify-content: space-around;
+  gap: 6px;
+}
+
+.discount-section .countries .cities .country .spain .location-icon-size {
+  width: 13px;
+  height: 16px;
+}
+
+.discount-section .countries .cities .country .spain .place {
+  line-height: 20px;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  color: #666666;
+}
+
+.discount-section .countries .cities .country .value {
+  margin-top: -5px;
+}
+
+/* <------------------------------ Discount section completed ------------------------------> */
+
+/* <------------------------------ Vacation section starts ------------------------------> */
+
+.vacation-section {
+  margin-top: 150px;
+  justify-self: center;
+}
+
+.vacation-section .things {
+  display: flex;
+  justify-self: center;
+  margin-left: 130px;
+}
+
+.vacation-section .things .todo-heading {
+  text-align: center;
+  font-size: 48px;
+  font-family: "volkhov", sans-serif;
+}
+
+.vacation-section .things .todo-heading .todo {
+  color: #fa7436;
+}
+
+.vacation-section .things .todo-content {
+  color: #666666;
+  line-height: 32px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-family: "poppins", sans-serif;
+  text-align: center;
+}
+
+.vacation-section .things .flight-image {
+  margin-top: 5px;
+  margin-left: 20px;
+}
+
+.vacation-section .move {
+  display: flex;
+  justify-content: end;
+}
+
+.vacation-section .vacation-places {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.vacation-section .vacation-places .cities {
+  box-shadow: 0px 3px 9px 3px rgba(0, 0, 0, 0.1);
+  border-radius: 18px;
+}
+
+.vacation-section .vacation-places .cities .madrid {
+  display: flex;
+  justify-content: space-around;
+  gap: 80px;
+  margin-block: 25px;
+}
+
+.vacation-section .vacation-places .cities .madrid .mad {
+  line-height: 32px;
+  font-size: 24px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+}
+
+.vacation-section .vacation-places .cities .madrid .rate {
+  color: #fa7436;
+  line-height: 32px;
+  font-size: 24px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+}
+
+.vacation-section .vacation-places .cities .country {
+  display: flex;
+  justify-content: space-around;
+  gap: 140px;
+  margin-block: 25px;
+}
+
+.vacation-section .vacation-places .cities .country .spain {
+  display: flex;
+  justify-content: space-around;
+  gap: 6px;
+}
+
+.vacation-section .vacation-places .cities .country .spain .location-icon-size {
+  width: 13px;
+  height: 16px;
+  margin-top: 3px;
+}
+
+.vacation-section .vacation-places .cities .country .spain .place {
+  line-height: 24px;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+  color: #666666;
+}
+
+.vacation-section .vacation-places .cities .country .star {
+  display: flex;
+  gap: 6px;
+  margin-right: 5px;
+}
+
+.vacation-section .vacation-places .cities .country .star .star1 {
+  height: 15px;
+  margin-top: 3px;
+}
+
+.vacation-section .vacation-places .cities .country .star .rating {
+  line-height: 24px;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  color: #666666;
+}
+
+/* <------------------------------ Vacation section completed ------------------------------> */
+
+/* <------------------------------ Testimonial section starts ------------------------------> */
+
+.testimonial-section {
+  margin-top: 70px;
+  justify-self: center;
+  padding-inline: 80px;
+  padding-top: 5px;
+  padding-bottom: 50px;
+  background-color: #f7f8fc;
+}
+
+.testimonial-section .feedback {
+  display: flex;
+  gap: 50px;
+  margin-top: 100px;
+  height: 400px;
+  width: 1920px;
+  justify-content: space-around;
+  position: relative;
+}
+
+.testimonial-section .feedback .first {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: absolute;
+  left: 385px;
+}
+
+.testimonial-section .feedback .first .people {
+  font-size: 48px;
+  font-family: "volkhov", sans-serif;
+  line-height: 54px;
+}
+
+.testimonial-section .feedback .first .people .journey {
+  color: #fa7436;
+}
+
+.testimonial-section .feedback .first .client {
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400px;
+  color: #666666;
+  line-height: 32px;
+}
+
+.testimonial-section .feedback .first .slide {
+  width: 112px;
+  height: 40px;
+}
+
+.testimonial-section .feedback .second {
+  position: absolute;
+  left: 850px;
+  z-index: auto;
+}
+
+.testimonial-section .feedback .second .testimonial-person {
+  position: absolute;
+  z-index: 6;
+}
+
+.testimonial-section .feedback .second .testimonial-card1 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding-block: 20px;
+  padding-left: 30px;
+  padding-right: 80px;
+  box-shadow: 0px 8px 32px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  height: 250px;
+  width: 500px;
+  z-index: 4;
+  background-color: #ffffff;
+  position: absolute;
+  top: 40px;
+  left: 30px;
+}
+
+.testimonial-section .feedback .second .testimonial-card2 {
+  padding-block: 20px;
+  padding-left: 30px;
+  padding-right: 80px;
+  padding-top: 165px;
+  box-shadow: 0px 8px 32px 3px rgba(0, 0, 1, 0.1);
+  border-radius: 10px;
+  height: 232px;
+  width: 471px;
+  z-index: 2;
+  position: absolute;
+  top: 130px;
+  left: 95px;
+}
+
+.testimonial-section .feedback .second .testimonial-content {
+  line-height: 32px;
+  font-size: 16px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+  color: #444444;
+}
+
+.testimonial-section .feedback .second .testimonial-name {
+  line-height: auto;
+  font-size: 18px;
+  font-family: "poppins", sans-serif;
+  font-weight: 600;
+  color: #222222;
+}
+
+.testimonial-section .feedback .third {
+  position: absolute;
+  left: 1380px;
+  top: -60px;
+}
+
+/* <------------------------------ Testimonial section completed ------------------------------> */
+
+/* <------------------------------ Blog section starts ------------------------------> */
+
+.blog-section {
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.blog-section .latest {
+  font-size: 48px;
+  font-family: "volkhov", sans-serif;
+  line-height: 54px;
+  text-align: center;
+}
+
+.blog-section .latest .journey {
+  color: #fa7436;
+}
+
+.blog-section .blog-cards {
+  display: flex;
+  gap: 25px;
+}
+
+.blog-section .blog-cards .blog-card {
+  margin-block: 50px;
+}
+
+.blog-section .blog-cards .blog-card .travel {
+  font-size: 18px;
+  line-height: 26px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+  color: #222222;
+  margin-block: 15px;
+}
+
+.blog-section .blog-cards .blog-card .travel-date {
+  font-size: 16px;
+  line-height: 26px;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  color: #999999;
+}
+
+.blog-section .slider {
+  text-align: center;
+}
+
+/* <------------------------------ Blog section completed ------------------------------> */
+
+/* <------------------------------ Footer section starts ------------------------------> */
+
+footer {
+  justify-self: center;
+}
+
+footer .subscribe {
+  margin-block: 100px;
+  position: relative;
+}
+
+footer .subscribe .offer {
+  position: relative;
+  top: 20px;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  background-color: #fa7436;
+  display: flex;
+  flex-direction: column;
+  justify-self: center;
+  width: 1155px;
+  height: 416px;
+  border-radius: 16px;
+  margin-bottom: 70px;
+  margin-right: 40px;
+}
+
+footer .subscribe .offer .tree {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 5px;
+}
+
+footer .subscribe .offer .get {
+  position: absolute;
+  top: 70px;
+  left: 350px;
+  text-align: center;
+  color: white;
+  font-size: 48px;
+}
+
+footer .subscribe .offer form {
+  margin-left: 20px;
+  margin-top: 16px;
+  position: absolute;
+  top: 250px;
+  left: 300px;
+  z-index: 1;
+}
+
+footer .subscribe .offer form input {
+  padding: 16px 400px 16px 30px;
+  border-radius: 5px;
+  border: none;
+}
+
+footer .subscribe .offer form .sub {
+  border: none;
+  border-radius: 5px;
+  padding-inline: 25px;
+  padding-block: 10px;
+  margin-right: 100px;
+  position: absolute;
+  left: 483px;
+  bottom: 6px;
+  background-color: #fa7436;
+  color: white;
+}
+
+footer .subscribe .offer .circle {
+  position: absolute;
+  top: 115px;
+  left: 2px;
+}
+
+footer .subscribe .offer .circle .circle-image {
+  width: 430px;
+  height: 300px;
+}
+
+footer .subscribe .about-us {
+  width: 1155px;
+  position: relative;
+  top: 50px;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  justify-self: center;
+  justify-content: space-between;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+  margin-right: 40px;
+  padding-bottom: 30px;
+}
+
+footer .subscribe .about-us .trabook .book-trip {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+footer .subscribe .about-us .trabook .book-trip .logo {
+  display: flex;
+  gap: 5px;
+}
+
+footer .subscribe .about-us .trabook .book-trip .logo .agency {
+  font-size: 24px;
+  font-family: "volkhov", sans-serif;
+  line-height: 24px;
+  font-weight: 700;
+  color: #222222;
+}
+
+footer .subscribe .about-us .trabook .book-trip .logo .logo-image {
+  height: 19px;
+  width: 19px;
+  margin-top: 2px;
+  color: #666666;
+}
+
+footer .subscribe .about-us .trabook .book-trip .agency-content {
+  font-size: 16px;
+  line-height: 32px;
+  font-family: "poppins", sans-serif;
+  font-weight: 500;
+  color: #666666;
+  margin-block: 10px;
+}
+
+footer .subscribe .about-us .contact {
+  display: flex;
+  gap: 120px;
+}
+
+footer .subscribe .about-us .contact .contact-heading {
+  font-size: 18px;
+  line-height: 26px;
+  font-family: "poppins", sans-serif;
+  font-weight: 600;
+  color: #222222;
+}
+
+footer .subscribe .about-us .contact .links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 26px;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  color: #666666;
+}
+
+footer .subscribe .copyright {
+  position: relative;
+  top: 80px;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 130px;
+}
+
+footer .subscribe .copyright .rights {
+  font-size: 16px;
+  line-height: auto;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  color: #666666;
+}
+
+footer .subscribe .copyright .terms {
+  font-size: 16px;
+  line-height: auto;
+  font-family: "poppins", sans-serif;
+  font-weight: 400;
+  color: #666666;
+  margin-right: 40px;
+}
+
+/* <------------------------------ Footer section completed ------------------------------> */
+
+/*<------------------------------ Media Queries starts ------------------------------> */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  header {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+    margin-left: 0;
+  }
+
+  header .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    position: static;
+  }
+
+  header .container .left {
+    position: static;
+    text-align: center;
+    margin-top: 50px;
+  }
+
+  header .container .right {
+    position: static;
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  header .info {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+  }
+
+  .things-section .things {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+    padding: 0 20px;
+  }
+
+  .things-section .todo-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .discount-section .countries {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .vacation-section .things {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+  }
+
+  .vacation-section .vacation-places {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonial-section .feedback {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 0 20px;
+  }
+
+  .testimonial-section .feedback .first,
+  .testimonial-section .feedback .second,
+  .testimonial-section .feedback .third {
+    position: static;
+    text-align: center;
+  }
+
+  .testimonial-section .feedback .second .testimonial-card1,
+  .testimonial-section .feedback .second .testimonial-card2 {
+    position: static;
+    margin: 20px auto;
+    width: 90%;
+  }
+
+  .blog-section .blog-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .subscribe .offer {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+  footer .subscribe .offer .get {
+    position: static;
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  footer .subscribe .offer form {
+    position: static;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .subscribe .offer form input {
+    padding: 16px 20px;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  footer .subscribe .offer form .sub {
+    position: static;
+    margin: 0;
+  }
+
+  footer .subscribe .about-us {
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+  }
+
+  footer .subscribe .about-us .contact {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 30px;
+  }
+
+  footer .subscribe .copyright {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (min-width: 426px) and (max-width: 767px) {
+  header {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    margin-left: 0;
+  }
+
+  header .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    position: static;
+  }
+
+  header .container .left,
+  header .container .right {
+    position: static;
+    text-align: center;
+  }
+
+  header .info {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    gap: 20px;
+  }
+
+  .things-section .things {
+    flex-direction: column;
+    margin-left: 0;
+    padding: 0 10px;
+    align-items: center;
+  }
+
+  .things-section .todo-cards {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .discount-section .countries {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .vacation-section .things,
+  .vacation-section .vacation-places {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+  }
+
+  .testimonial-section .feedback {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 0 10px;
+  }
+
+  .testimonial-section .feedback .first,
+  .testimonial-section .feedback .second {
+    position: static;
+    text-align: center;
+  }
+
+  .testimonial-section .feedback .second .testimonial-card1,
+  .testimonial-section .feedback .second .testimonial-card2 {
+    position: static;
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .blog-section .blog-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .subscribe .offer {
+    width: 100%;
+    padding: 20px;
+    height: auto;
+  }
+
+  footer .subscribe .offer .get {
+    position: static;
+    font-size: 28px;
+  }
+
+  footer .subscribe .offer form {
+    position: static;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .subscribe .offer form input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 10px;
+  }
+
+  footer .subscribe .offer form .sub {
+    position: static;
+    margin: 0;
+  }
+
+  footer .subscribe .about-us {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    padding: 20px;
+  }
+
+  footer .subscribe .about-us .contact {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  footer .subscribe .copyright {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 425px) {
+  header {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  header nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    margin-left: 0;
+  }
+
+  header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: static;
+  }
+
+  header .container .left,
+  header .container .right {
+    position: static;
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  header .info {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .things-section,
+  .vacation-section {
+    padding: 40px 10px;
+  }
+
+  .things-section .things,
+  .vacation-section .things {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+  }
+
+  .things-section .todo-cards,
+  .vacation-section .vacation-places {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .discount-section .countries {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .testimonial-section .feedback {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 10px;
+  }
+
+  .testimonial-section .feedback .first,
+  .testimonial-section .feedback .second {
+    position: static;
+    width: 100%;
+    text-align: center;
+  }
+
+  .testimonial-section .feedback .second .testimonial-card1,
+  .testimonial-section .feedback .second .testimonial-card2 {
+    position: static;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .blog-section .blog-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .subscribe .offer {
+    width: 100%;
+    padding: 20px;
+  }
+
+  footer .subscribe .offer .get {
+    position: static;
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  footer .subscribe .offer form {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .subscribe .offer form input {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 10px;
+  }
+
+  footer .subscribe .offer form .sub {
+    margin: 0;
+  }
+
+  footer .subscribe .about-us {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  footer .subscribe .about-us .contact {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  footer .subscribe .copyright {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+}
+
+/*<------------------------------ Media Queries completed ------------------------------> */
